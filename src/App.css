@@ -1,0 +1,363 @@
+/* 1. Global styling */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #202938;
+  background: #ffffff;
+}
+
+.homepage {
+  min-height: 100vh;
+}
+
+/* 2. Navigation bar */
+
+.navbar {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: #172554;
+}
+
+.logo span {
+  color: #2563eb;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: #2563eb;
+}
+
+.nav-button {
+  background: #2563eb;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* 3. Hero section */
+
+.hero {
+  text-align: center;
+  padding: 95px 20px;
+  background: #f8faff;
+}
+
+.tagline {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  color: #172554;
+  font-size: 46px;
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #2563eb;
+}
+
+.hero-description {
+  max-width: 680px;
+  margin: 0 auto 30px;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.hero-button {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* 4. Login portal section */
+
+.portal-section {
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.portal-section h2 {
+  color: #172554;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.section-description {
+  color: #64748b;
+}
+
+.portal-container {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin: 45px auto 0;
+}
+
+.portal-card {
+  width: 350px;
+  padding: 35px 28px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: white;
+  transition: 0.2s;
+}
+
+.portal-card:hover {
+  border-color: #93b4ff;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.portal-icon {
+  font-size: 38px;
+  margin-bottom: 18px;
+}
+
+.portal-card h3 {
+  color: #172554;
+  font-size: 21px;
+  margin-bottom: 14px;
+}
+
+.portal-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.portal-button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* 5. About section */
+
+.about-section {
+  text-align: center;
+  padding: 55px 20px;
+  background: #f8faff;
+}
+
+.about-section h2 {
+  color: #172554;
+  margin-bottom: 15px;
+}
+
+.about-section p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+/* 6. Footer */
+
+.footer {
+  padding: 24px;
+  text-align: center;
+  border-top: 1px solid #eeeeee;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* 7. Mobile responsive design */
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .portal-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .portal-card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+/* Login page layout */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: #f8faff;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.login-icon {
+  font-size: 42px;
+  margin: 25px 0 15px;
+}
+
+.login-card h1 {
+  color: #172554;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.login-description {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.login-card form {
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.login-card label {
+  display: block;
+  color: #374151;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.login-card input:focus {
+  border-color: #2563eb;
+}
+
+.login-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-button:hover {
+  background: #1d4ed8;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 25px;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.staff-note {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+.login-message {
+  margin-top: 18px;
+  color: #2563eb;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Password show and hide */
+
+.password-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-container input {
+  padding-right: 65px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
